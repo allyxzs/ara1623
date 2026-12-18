@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660">
+<rect width="760" height="660" rx="18" fill="#0b1420"/>
+<text x="28" y="38" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8f6ff">Ecosystem Simulator</text>
+<text x="28" y="84" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y0</text>
+<rect x="210" y="64" width="271.9" height="24" rx="12" fill="#f87171"/>
+<text x="493.9" y="82" font-family="sans-serif" font-size="14" fill="#e8f6ff">40.00</text>
+<text x="28" y="128" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y1</text>
+<rect x="210" y="108" width="395.3" height="24" rx="12" fill="#f87171"/>
+<text x="617.3" y="126" font-family="sans-serif" font-size="14" fill="#e8f6ff">58.16</text>
+<text x="28" y="172" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y2</text>
+<rect x="210" y="152" width="420.1" height="24" rx="12" fill="#f87171"/>
+<text x="642.1" y="170" font-family="sans-serif" font-size="14" fill="#e8f6ff">61.80</text>
+<text x="28" y="216" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y3</text>
+<rect x="210" y="196" width="252.9" height="24" rx="12" fill="#f87171"/>
+<text x="474.9" y="214" font-family="sans-serif" font-size="14" fill="#e8f6ff">37.20</text>
+<text x="28" y="260" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y4</text>
+<rect x="210" y="240" width="122.9" height="24" rx="12" fill="#f87171"/>
+<text x="344.9" y="258" font-family="sans-serif" font-size="14" fill="#e8f6ff">18.08</text>
+<text x="28" y="304" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y5</text>
+<rect x="210" y="284" width="79.9" height="24" rx="12" fill="#f87171"/>
+<text x="301.9" y="302" font-family="sans-serif" font-size="14" fill="#e8f6ff">11.76</text>
+<text x="28" y="348" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y6</text>
+<rect x="210" y="328" width="75.0" height="24" rx="12" fill="#f87171"/>
+<text x="297.0" y="346" font-family="sans-serif" font-size="14" fill="#e8f6ff">11.04</text>
+<text x="28" y="392" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y7</text>
+<rect x="210" y="372" width="92.3" height="24" rx="12" fill="#f87171"/>
+<text x="314.3" y="390" font-family="sans-serif" font-size="14" fill="#e8f6ff">13.57</text>
+<text x="28" y="436" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y8</text>
+<rect x="210" y="416" width="133.7" height="24" rx="12" fill="#f87171"/>
+<text x="355.7" y="434" font-family="sans-serif" font-size="14" fill="#e8f6ff">19.67</text>
+<text x="28" y="480" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y9</text>
+<rect x="210" y="460" width="209.5" height="24" rx="12" fill="#f87171"/>
+<text x="431.5" y="478" font-family="sans-serif" font-size="14" fill="#e8f6ff">30.83</text>
+<text x="28" y="524" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y10</text>
+<rect x="210" y="504" width="325.1" height="24" rx="12" fill="#f87171"/>
+<text x="547.1" y="522" font-family="sans-serif" font-size="14" fill="#e8f6ff">47.83</text>
+<text x="28" y="568" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y11</text>
+<rect x="210" y="548" width="430.0" height="24" rx="12" fill="#f87171"/>
+<text x="652.0" y="566" font-family="sans-serif" font-size="14" fill="#e8f6ff">63.26</text>
+<text x="28" y="612" font-family="sans-serif" font-size="14" fill="#a9c3d9">Y12</text>
+<rect x="210" y="592" width="362.1" height="24" rx="12" fill="#f87171"/>
+<text x="584.1" y="610" font-family="sans-serif" font-size="14" fill="#e8f6ff">53.27</text>
+</svg>
